@@ -1,0 +1,846 @@
+
+/* =====================================
+   GLOBAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #08060d;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+span {
+    color: #a855f7;
+}
+
+main {
+    width: 100%;
+}
+
+section {
+    padding: 75px 7%;
+}
+
+.btn {
+    display: inline-block;
+    background: #a855f7;
+    color: #ffffff;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #c084fc;
+    color: #08060d;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   HEADER AND NAVIGATION
+===================================== */
+
+.site-header {
+    width: 100%;
+    min-height: 85px;
+    padding: 12px 7%;
+    background: #100b19;
+    border-bottom: 1px solid #39204f;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    position: relative;
+    z-index: 1000;
+}
+
+.logo {
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.logo h2 {
+    font-size: 27px;
+    line-height: 1.2;
+}
+
+.logo p {
+    color: #b9afc5;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #c084fc;
+}
+
+/* Hamburger */
+
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid #a855f7;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 7px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: #ffffff;
+    margin: 5px auto;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 6, 13, 0.98),
+        rgba(25, 13, 41, 0.90)
+    );
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-tag {
+    color: #c084fc;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.hero h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    color: #b9afc5;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+/* =====================================
+   SECTION HEADINGS
+===================================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading p {
+    color: #c084fc;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+/* =====================================
+   GAME CARDS
+===================================== */
+
+.games-section {
+    background: #08060d;
+}
+
+.game-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.game-card {
+    background: #100b19;
+    border: 1px solid #39204f;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    min-width: 0;
+}
+
+.game-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.25);
+}
+
+.game-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: #b9afc5;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card-content a,
+.news-content a {
+    color: #c084fc;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.card-content a:hover,
+.news-content a:hover {
+    color: #ffffff;
+}
+
+.update-pill {
+    display: inline-block;
+    color: #93c5fd;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   NEWS SECTION
+===================================== */
+
+.news-section {
+    background: #100b19;
+}
+
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.news-card {
+    background: #190d29;
+    border: 1px solid #39204f;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    min-width: 0;
+}
+
+.news-card:hover {
+    transform: translateY(-6px);
+}
+
+.news-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 22px;
+}
+
+.news-category {
+    color: #c084fc;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.news-content h3 {
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.news-content p {
+    color: #b9afc5;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about-section {
+    background: #190d29;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-content > p:first-child {
+    color: #c084fc;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.about-content p {
+    color: #b9afc5;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   PAGE BANNER
+===================================== */
+
+.page-banner {
+    text-align: center;
+    padding: 75px 7%;
+    background: #190d29;
+}
+
+.page-banner .eyebrow {
+    color: #c084fc;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.page-banner h1 {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.page-banner p:last-child {
+    color: #b9afc5;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* =====================================
+   INNER PAGES
+===================================== */
+
+.inner-section {
+    padding: 75px 7%;
+}
+
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.info-panel,
+.value-box {
+    background: #100b19;
+    border: 1px solid #39204f;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.info-panel h3,
+.value-box h3 {
+    color: #c084fc;
+    margin-bottom: 12px;
+}
+
+.info-panel p,
+.muted {
+    color: #b9afc5;
+}
+
+.about-title {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.purpose-section {
+    background: #100b19;
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* =====================================
+   GAMES FILTER
+===================================== */
+
+.games-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.games-filter a {
+    color: #b9afc5;
+    border: 1px solid #39204f;
+    border-radius: 25px;
+    padding: 8px 18px;
+    font-size: 14px;
+}
+
+.games-filter a:hover,
+.games-filter a.selected {
+    background: #a855f7;
+    color: #ffffff;
+}
+
+/* =====================================
+   CONTACT PAGE
+===================================== */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 45px;
+    align-items: start;
+}
+
+.contact-title {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.contact-intro {
+    margin-bottom: 25px;
+}
+
+.contact-details {
+    display: grid;
+    gap: 18px;
+}
+
+.contact-item {
+    background: #100b19;
+    border: 1px solid #39204f;
+    padding: 18px;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contact-item strong {
+    color: #c084fc;
+}
+
+.contact-item a {
+    color: #ffffff;
+}
+
+.contact-form {
+    background: #100b19;
+    border: 1px solid #39204f;
+    border-radius: 10px;
+    padding: 30px;
+    min-width: 0;
+}
+
+.contact-form h2 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.contact-form > p {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    background: #190d29;
+    border: 1px solid #39204f;
+    color: #ffffff;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 1px solid #a855f7;
+    border-color: #a855f7;
+}
+
+.contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-form select option {
+    background: #190d29;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-submit {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.form-note {
+    color: #b9afc5;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.success-message {
+    display: none;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #a855f7;
+    background: #190d29;
+    color: #c084fc;
+    border-radius: 5px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: #100b19;
+    padding: 45px 7% 25px;
+    text-align: center;
+    border-top: 1px solid #39204f;
+}
+
+.footer-logo {
+    display: inline-block;
+    color: #ffffff;
+}
+
+.footer-logo h2 {
+    font-size: 28px;
+}
+
+.footer-logo p {
+    color: #b9afc5;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #c084fc;
+}
+
+footer hr {
+    border: 0;
+    border-top: 1px solid #39204f;
+}
+
+.copyright {
+    color: #b9afc5;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 1024px) {
+    .game-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .news-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .main-nav {
+        gap: 18px;
+    }
+
+    section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 768px) {
+
+    .site-header {
+        min-height: 75px;
+        padding: 12px 5%;
+        flex-wrap: wrap;
+    }
+
+    .logo h2 {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: #100b19;
+        border-top: 1px solid #39204f;
+        padding: 10px 0;
+    }
+
+    .main-nav.show {
+        display: flex;
+    }
+
+    .main-nav a {
+        text-align: center;
+        padding: 13px;
+        width: 100%;
+        border-bottom: 1px solid rgba(192, 132, 252, 0.12);
+    }
+
+    .main-nav a:last-child {
+        border-bottom: none;
+    }
+
+    .hero {
+        min-height: 450px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .page-banner h1 {
+        font-size: 38px;
+    }
+
+    .two-column,
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .value-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE PHONES
+===================================== */
+
+@media (max-width: 480px) {
+
+    section {
+        padding: 50px 5%;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .page-banner {
+        padding: 55px 5%;
+    }
+
+    .page-banner h1 {
+        font-size: 32px;
+    }
+
+    .game-container,
+    .news-container,
+    .value-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-card img,
+    .news-card img {
+        height: 210px;
+    }
+
+    .card-content,
+    .news-content {
+        padding: 18px;
+    }
+
+    .about-content h2,
+    .about-title {
+        font-size: 28px;
+    }
+
+    .contact-title {
+        font-size: 27px;
+    }
+
+    .contact-form {
+        padding: 18px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+    .copyright {
+        line-height: 1.8;
+    }
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+button,
+a,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #c084fc;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
